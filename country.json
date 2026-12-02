@@ -1,0 +1,1279 @@
+{
+  "name": "Colombia",
+  "slug": "colombia",
+  "iso2": "CO",
+  "accent": "#FCD116",
+  "capital": "Bogotá",
+  "officialName": "Republic of Colombia",
+  "tagline": "Bogotá files of Abelardo de la Espriella's cabinet, from the cédula and the DIAN to health and social protection",
+  "population": "~52 million (2025 estimate)",
+  "departmentsOnline": 18,
+  "languages": [
+    "Spanish"
+  ],
+  "heroVariant": "banner",
+  "valueProps": [
+    "The August 2026 cabinet is the list, without the previous equality ministry",
+    "The DIAN, the ADRES, the SIMAT, and the ICFES are the names on the forms",
+    "Departments and the Capital District are the map"
+  ],
+  "priorityServices": [
+    "ministry-of-health-and-social-protection",
+    "ministry-of-national-education",
+    "ministry-of-the-interior",
+    "ministry-of-foreign-affairs",
+    "ministry-of-finance-and-public-credit",
+    "ministry-of-justice-and-law"
+  ],
+  "nationalFocus": "De la Espriella's Bogotá cabinet: the cédula, the DIAN, the ADRES, and national education.",
+  "geo": {
+    "levels": [
+      "Department",
+      "Municipality",
+      "Locality"
+    ],
+    "regions": [
+      {
+        "name": "Capital District",
+        "districts": [
+          {
+            "name": "Chapinero",
+            "areas": [
+              "Chapinero",
+              "Kennedy"
+            ]
+          },
+          {
+            "name": "Kennedy",
+            "areas": [
+              "Kennedy",
+              "Chapinero"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Antioquia",
+        "districts": [
+          {
+            "name": "Medellín",
+            "areas": [
+              "Medellín",
+              "Rionegro"
+            ]
+          },
+          {
+            "name": "Rionegro",
+            "areas": [
+              "Rionegro",
+              "Medellín"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Valle del Cauca",
+        "districts": [
+          {
+            "name": "Cali",
+            "areas": [
+              "Cali",
+              "Buenaventura"
+            ]
+          },
+          {
+            "name": "Buenaventura",
+            "areas": [
+              "Buenaventura",
+              "Cali"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Atlántico",
+        "districts": [
+          {
+            "name": "Barranquilla",
+            "areas": [
+              "Barranquilla",
+              "Soledad"
+            ]
+          },
+          {
+            "name": "Soledad",
+            "areas": [
+              "Soledad",
+              "Barranquilla"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Cundinamarca",
+        "districts": [
+          {
+            "name": "Soacha",
+            "areas": [
+              "Soacha",
+              "Zipaquirá"
+            ]
+          },
+          {
+            "name": "Zipaquirá",
+            "areas": [
+              "Zipaquirá",
+              "Soacha"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Santander",
+        "districts": [
+          {
+            "name": "Bucaramanga",
+            "areas": [
+              "Bucaramanga",
+              "Barrancabermeja"
+            ]
+          },
+          {
+            "name": "Barrancabermeja",
+            "areas": [
+              "Barrancabermeja",
+              "Bucaramanga"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Bolívar",
+        "districts": [
+          {
+            "name": "Cartagena",
+            "areas": [
+              "Cartagena",
+              "Magangué"
+            ]
+          },
+          {
+            "name": "Magangué",
+            "areas": [
+              "Magangué",
+              "Cartagena"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Nariño",
+        "districts": [
+          {
+            "name": "Pasto",
+            "areas": [
+              "Pasto",
+              "Tumaco"
+            ]
+          },
+          {
+            "name": "Tumaco",
+            "areas": [
+              "Tumaco",
+              "Pasto"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Tolima",
+        "districts": [
+          {
+            "name": "Ibagué",
+            "areas": [
+              "Ibagué",
+              "Espinal"
+            ]
+          },
+          {
+            "name": "Espinal",
+            "areas": [
+              "Espinal",
+              "Ibagué"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Huila",
+        "districts": [
+          {
+            "name": "Neiva",
+            "areas": [
+              "Neiva",
+              "Pitalito"
+            ]
+          },
+          {
+            "name": "Pitalito",
+            "areas": [
+              "Pitalito",
+              "Neiva"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Caldas",
+        "districts": [
+          {
+            "name": "Manizales",
+            "areas": [
+              "Manizales",
+              "La Dorada"
+            ]
+          },
+          {
+            "name": "La Dorada",
+            "areas": [
+              "La Dorada",
+              "Manizales"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Risaralda",
+        "districts": [
+          {
+            "name": "Pereira",
+            "areas": [
+              "Pereira",
+              "Dosquebradas"
+            ]
+          },
+          {
+            "name": "Dosquebradas",
+            "areas": [
+              "Dosquebradas",
+              "Pereira"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Norte de Santander",
+        "districts": [
+          {
+            "name": "Cúcuta",
+            "areas": [
+              "Cúcuta",
+              "Ocaña"
+            ]
+          },
+          {
+            "name": "Ocaña",
+            "areas": [
+              "Ocaña",
+              "Cúcuta"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Córdoba",
+        "districts": [
+          {
+            "name": "Montería",
+            "areas": [
+              "Montería",
+              "Lorica"
+            ]
+          },
+          {
+            "name": "Lorica",
+            "areas": [
+              "Lorica",
+              "Montería"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Chocó",
+        "districts": [
+          {
+            "name": "Quibdó",
+            "areas": [
+              "Quibdó",
+              "Istmina"
+            ]
+          },
+          {
+            "name": "Istmina",
+            "areas": [
+              "Istmina",
+              "Quibdó"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "La Guajira",
+        "districts": [
+          {
+            "name": "Riohacha",
+            "areas": [
+              "Riohacha",
+              "Maicao"
+            ]
+          },
+          {
+            "name": "Maicao",
+            "areas": [
+              "Maicao",
+              "Riohacha"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Amazonas",
+        "districts": [
+          {
+            "name": "Leticia",
+            "areas": [
+              "Leticia",
+              "Puerto Nariño"
+            ]
+          },
+          {
+            "name": "Puerto Nariño",
+            "areas": [
+              "Puerto Nariño",
+              "Leticia"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "San Andrés",
+        "districts": [
+          {
+            "name": "San Andrés",
+            "areas": [
+              "San Andrés",
+              "Providencia"
+            ]
+          },
+          {
+            "name": "Providencia",
+            "areas": [
+              "Providencia",
+              "San Andrés"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Presidential republic. The president is head of state and head of government and names the cabinet. There is no prime minister.",
+  "executive": "Verified 2 December 2026: President Abelardo de la Espriella, inaugurated on 7 August 2026. Ana María Vesga holds health and social protection. Viviane Morales holds national education. The ministries page for this cabinet does not include the equality ministry of the previous government.",
+  "repoDescription": "Colombia portal for Abelardo de la Espriella's cabinet, inaugurated in Bogotá on 7 August 2026: the cédula, the DIAN, and the ADRES. By Imran Ahmed.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Ministries_of_Colombia",
+    "https://en.wikipedia.org/wiki/List_of_current_heads_of_state_and_government"
+  ],
+  "ministries": [
+    {
+      "slug": "ministry-of-health-and-social-protection",
+      "name": "Ministry of Health and Social Protection",
+      "description": "Ministry of Health and Social Protection is a desk in Abelardo de la Espriella's cabinet, inaugurated on 7 August 2026. Ana María Vesga holds health and social protection. Viviane Morales holds national education. The cédula is the number on the file. Petro's equality ministry is not in this cabinet.",
+      "icon": "HeartPulse",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Afiliación a la ADRES",
+          "description": "Afiliación a la ADRES is filed with Ministry of Health and Social Protection. Ministry of Health and Social Protection is a desk in Abelardo de la Espriella's cabinet, inaugurated on 7 August 2026. Ana María Vesga holds health and social protection. Viviane Morales holds national education. The cédula is the number on the file. Petro's equality ministry is not in this cabinet."
+        },
+        {
+          "name": "Cita en la IPS",
+          "description": "Cita en la IPS is filed with Ministry of Health and Social Protection. Ministry of Health and Social Protection is a desk in Abelardo de la Espriella's cabinet, inaugurated on 7 August 2026. Ana María Vesga holds health and social protection. Viviane Morales holds national education. The cédula is the number on the file. Petro's equality ministry is not in this cabinet."
+        },
+        {
+          "name": "Carnet de vacunación",
+          "description": "Carnet de vacunación is filed with Ministry of Health and Social Protection. Ministry of Health and Social Protection is a desk in Abelardo de la Espriella's cabinet, inaugurated on 7 August 2026. Ana María Vesga holds health and social protection. Viviane Morales holds national education. The cédula is the number on the file. Petro's equality ministry is not in this cabinet."
+        }
+      ],
+      "commonIssues": [
+        "The cédula de ciudadanía spelling does not match the Afiliación a la ADRES file, so Ministry of Health and Social Protection sends the applicant back.",
+        "Cita en la IPS slots in Bogotá fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Carnet de vacunación was issued without the stamp Ministry of Health and Social Protection requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original cédula de ciudadanía. Ministry of Health and Social Protection will not open a Afiliación a la ADRES file from a phone photo alone.",
+        "Keep the stamped receipt for Cita en la IPS with the cédula de ciudadanía until Ministry of Health and Social Protection marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Afiliación a la ADRES",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Afiliación a la ADRES",
+              "body": "Ministry of Health and Social Protection is a desk in Abelardo de la Espriella's cabinet, inaugurated on 7 August 2026. Ana María Vesga holds health and social protection. Viviane Morales holds national education. The cédula is the number on the file. Petro's equality ministry is not in this cabinet. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the cédula de ciudadanía to the form",
+              "body": "The name and number on the cédula de ciudadanía must match the Afiliación a la ADRES form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Afiliación a la ADRES receipt before you leave Bogotá. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ],
+      "role": "health"
+    },
+    {
+      "slug": "ministry-of-national-education",
+      "name": "Ministry of National Education",
+      "description": "Ministry of National Education is a desk in Abelardo de la Espriella's cabinet, inaugurated on 7 August 2026. Ana María Vesga holds health and social protection. Viviane Morales holds national education. The cédula is the number on the file. Petro's equality ministry is not in this cabinet.",
+      "icon": "GraduationCap",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Registro en el SIMAT",
+          "description": "Registro en el SIMAT is filed with Ministry of National Education. Ministry of National Education is a desk in Abelardo de la Espriella's cabinet, inaugurated on 7 August 2026. Ana María Vesga holds health and social protection. Viviane Morales holds national education. The cédula is the number on the file. Petro's equality ministry is not in this cabinet."
+        },
+        {
+          "name": "Resultado ICFES",
+          "description": "Resultado ICFES is filed with Ministry of National Education. Ministry of National Education is a desk in Abelardo de la Espriella's cabinet, inaugurated on 7 August 2026. Ana María Vesga holds health and social protection. Viviane Morales holds national education. The cédula is the number on the file. Petro's equality ministry is not in this cabinet."
+        },
+        {
+          "name": "Nombramiento docente",
+          "description": "Nombramiento docente is filed with Ministry of National Education. Ministry of National Education is a desk in Abelardo de la Espriella's cabinet, inaugurated on 7 August 2026. Ana María Vesga holds health and social protection. Viviane Morales holds national education. The cédula is the number on the file. Petro's equality ministry is not in this cabinet."
+        }
+      ],
+      "commonIssues": [
+        "The cédula de ciudadanía spelling does not match the Registro en el SIMAT file, so Ministry of National Education sends the applicant back.",
+        "Resultado ICFES slots in Bogotá fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Nombramiento docente was issued without the stamp Ministry of National Education requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original cédula de ciudadanía. Ministry of National Education will not open a Registro en el SIMAT file from a phone photo alone.",
+        "Keep the stamped receipt for Resultado ICFES with the cédula de ciudadanía until Ministry of National Education marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Registro en el SIMAT",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Registro en el SIMAT",
+              "body": "Ministry of National Education is a desk in Abelardo de la Espriella's cabinet, inaugurated on 7 August 2026. Ana María Vesga holds health and social protection. Viviane Morales holds national education. The cédula is the number on the file. Petro's equality ministry is not in this cabinet. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the cédula de ciudadanía to the form",
+              "body": "The name and number on the cédula de ciudadanía must match the Registro en el SIMAT form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Registro en el SIMAT receipt before you leave Bogotá. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ],
+      "role": "education"
+    },
+    {
+      "slug": "ministry-of-the-interior",
+      "name": "Ministry of the Interior",
+      "description": "Ministry of the Interior is a desk in Abelardo de la Espriella's cabinet, inaugurated on 7 August 2026. Ana María Vesga holds health and social protection. Viviane Morales holds national education. The cédula is the number on the file. Petro's equality ministry is not in this cabinet.",
+      "icon": "Shield",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Cédula de ciudadanía",
+          "description": "Cédula de ciudadanía is filed with Ministry of the Interior. Ministry of the Interior is a desk in Abelardo de la Espriella's cabinet, inaugurated on 7 August 2026. Ana María Vesga holds health and social protection. Viviane Morales holds national education. The cédula is the number on the file. Petro's equality ministry is not in this cabinet."
+        },
+        {
+          "name": "Certificado de residencia",
+          "description": "Certificado de residencia is filed with Ministry of the Interior. Ministry of the Interior is a desk in Abelardo de la Espriella's cabinet, inaugurated on 7 August 2026. Ana María Vesga holds health and social protection. Viviane Morales holds national education. The cédula is the number on the file. Petro's equality ministry is not in this cabinet."
+        },
+        {
+          "name": "Consulta de convivencia",
+          "description": "Consulta de convivencia is filed with Ministry of the Interior. Ministry of the Interior is a desk in Abelardo de la Espriella's cabinet, inaugurated on 7 August 2026. Ana María Vesga holds health and social protection. Viviane Morales holds national education. The cédula is the number on the file. Petro's equality ministry is not in this cabinet."
+        }
+      ],
+      "commonIssues": [
+        "The cédula de ciudadanía spelling does not match the Cédula de ciudadanía file, so Ministry of the Interior sends the applicant back.",
+        "Certificado de residencia slots in Bogotá fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Consulta de convivencia was issued without the stamp Ministry of the Interior requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original cédula de ciudadanía. Ministry of the Interior will not open a Cédula de ciudadanía file from a phone photo alone.",
+        "Keep the stamped receipt for Certificado de residencia with the cédula de ciudadanía until Ministry of the Interior marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Cédula de ciudadanía",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Cédula de ciudadanía",
+              "body": "Ministry of the Interior is a desk in Abelardo de la Espriella's cabinet, inaugurated on 7 August 2026. Ana María Vesga holds health and social protection. Viviane Morales holds national education. The cédula is the number on the file. Petro's equality ministry is not in this cabinet. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the cédula de ciudadanía to the form",
+              "body": "The name and number on the cédula de ciudadanía must match the Cédula de ciudadanía form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Cédula de ciudadanía receipt before you leave Bogotá. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-foreign-affairs",
+      "name": "Ministry of Foreign Affairs",
+      "description": "Ministry of Foreign Affairs is a desk in Abelardo de la Espriella's cabinet, inaugurated on 7 August 2026. Ana María Vesga holds health and social protection. Viviane Morales holds national education. The cédula is the number on the file. Petro's equality ministry is not in this cabinet.",
+      "icon": "Globe",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Pasaporte",
+          "description": "Pasaporte is filed with Ministry of Foreign Affairs. Ministry of Foreign Affairs is a desk in Abelardo de la Espriella's cabinet, inaugurated on 7 August 2026. Ana María Vesga holds health and social protection. Viviane Morales holds national education. The cédula is the number on the file. Petro's equality ministry is not in this cabinet."
+        },
+        {
+          "name": "Registro consular",
+          "description": "Registro consular is filed with Ministry of Foreign Affairs. Ministry of Foreign Affairs is a desk in Abelardo de la Espriella's cabinet, inaugurated on 7 August 2026. Ana María Vesga holds health and social protection. Viviane Morales holds national education. The cédula is the number on the file. Petro's equality ministry is not in this cabinet."
+        },
+        {
+          "name": "Apostilla",
+          "description": "Apostilla is filed with Ministry of Foreign Affairs. Ministry of Foreign Affairs is a desk in Abelardo de la Espriella's cabinet, inaugurated on 7 August 2026. Ana María Vesga holds health and social protection. Viviane Morales holds national education. The cédula is the number on the file. Petro's equality ministry is not in this cabinet."
+        }
+      ],
+      "commonIssues": [
+        "The cédula de ciudadanía spelling does not match the Pasaporte file, so Ministry of Foreign Affairs sends the applicant back.",
+        "Registro consular slots in Bogotá fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Apostilla was issued without the stamp Ministry of Foreign Affairs requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original cédula de ciudadanía. Ministry of Foreign Affairs will not open a Pasaporte file from a phone photo alone.",
+        "Keep the stamped receipt for Registro consular with the cédula de ciudadanía until Ministry of Foreign Affairs marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Pasaporte",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Pasaporte",
+              "body": "Ministry of Foreign Affairs is a desk in Abelardo de la Espriella's cabinet, inaugurated on 7 August 2026. Ana María Vesga holds health and social protection. Viviane Morales holds national education. The cédula is the number on the file. Petro's equality ministry is not in this cabinet. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the cédula de ciudadanía to the form",
+              "body": "The name and number on the cédula de ciudadanía must match the Pasaporte form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Pasaporte receipt before you leave Bogotá. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-finance-and-public-credit",
+      "name": "Ministry of Finance and Public Credit",
+      "description": "Ministry of Finance and Public Credit is a desk in Abelardo de la Espriella's cabinet, inaugurated on 7 August 2026. Ana María Vesga holds health and social protection. Viviane Morales holds national education. The cédula is the number on the file. Petro's equality ministry is not in this cabinet.",
+      "icon": "Banknote",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Declaración DIAN",
+          "description": "Declaración DIAN is filed with Ministry of Finance and Public Credit. Ministry of Finance and Public Credit is a desk in Abelardo de la Espriella's cabinet, inaugurated on 7 August 2026. Ana María Vesga holds health and social protection. Viviane Morales holds national education. The cédula is the number on the file. Petro's equality ministry is not in this cabinet."
+        },
+        {
+          "name": "RUT",
+          "description": "RUT is filed with Ministry of Finance and Public Credit. Ministry of Finance and Public Credit is a desk in Abelardo de la Espriella's cabinet, inaugurated on 7 August 2026. Ana María Vesga holds health and social protection. Viviane Morales holds national education. The cédula is the number on the file. Petro's equality ministry is not in this cabinet."
+        },
+        {
+          "name": "Certificado de deuda",
+          "description": "Certificado de deuda is filed with Ministry of Finance and Public Credit. Ministry of Finance and Public Credit is a desk in Abelardo de la Espriella's cabinet, inaugurated on 7 August 2026. Ana María Vesga holds health and social protection. Viviane Morales holds national education. The cédula is the number on the file. Petro's equality ministry is not in this cabinet."
+        }
+      ],
+      "commonIssues": [
+        "The cédula de ciudadanía spelling does not match the Declaración DIAN file, so Ministry of Finance and Public Credit sends the applicant back.",
+        "RUT slots in Bogotá fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Certificado de deuda was issued without the stamp Ministry of Finance and Public Credit requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original cédula de ciudadanía. Ministry of Finance and Public Credit will not open a Declaración DIAN file from a phone photo alone.",
+        "Keep the stamped receipt for RUT with the cédula de ciudadanía until Ministry of Finance and Public Credit marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Declaración DIAN",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Declaración DIAN",
+              "body": "Ministry of Finance and Public Credit is a desk in Abelardo de la Espriella's cabinet, inaugurated on 7 August 2026. Ana María Vesga holds health and social protection. Viviane Morales holds national education. The cédula is the number on the file. Petro's equality ministry is not in this cabinet. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the cédula de ciudadanía to the form",
+              "body": "The name and number on the cédula de ciudadanía must match the Declaración DIAN form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Declaración DIAN receipt before you leave Bogotá. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-justice-and-law",
+      "name": "Ministry of Justice and Law",
+      "description": "Ministry of Justice and Law is a desk in Abelardo de la Espriella's cabinet, inaugurated on 7 August 2026. Ana María Vesga holds health and social protection. Viviane Morales holds national education. The cédula is the number on the file. Petro's equality ministry is not in this cabinet.",
+      "icon": "Scale",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Antecedentes judiciales",
+          "description": "Antecedentes judiciales is filed with Ministry of Justice and Law. Ministry of Justice and Law is a desk in Abelardo de la Espriella's cabinet, inaugurated on 7 August 2026. Ana María Vesga holds health and social protection. Viviane Morales holds national education. The cédula is the number on the file. Petro's equality ministry is not in this cabinet."
+        },
+        {
+          "name": "Copia de sentencia",
+          "description": "Copia de sentencia is filed with Ministry of Justice and Law. Ministry of Justice and Law is a desk in Abelardo de la Espriella's cabinet, inaugurated on 7 August 2026. Ana María Vesga holds health and social protection. Viviane Morales holds national education. The cédula is the number on the file. Petro's equality ministry is not in this cabinet."
+        },
+        {
+          "name": "Consulta de casa de justicia",
+          "description": "Consulta de casa de justicia is filed with Ministry of Justice and Law. Ministry of Justice and Law is a desk in Abelardo de la Espriella's cabinet, inaugurated on 7 August 2026. Ana María Vesga holds health and social protection. Viviane Morales holds national education. The cédula is the number on the file. Petro's equality ministry is not in this cabinet."
+        }
+      ],
+      "commonIssues": [
+        "The cédula de ciudadanía spelling does not match the Antecedentes judiciales file, so Ministry of Justice and Law sends the applicant back.",
+        "Copia de sentencia slots in Bogotá fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Consulta de casa de justicia was issued without the stamp Ministry of Justice and Law requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original cédula de ciudadanía. Ministry of Justice and Law will not open a Antecedentes judiciales file from a phone photo alone.",
+        "Keep the stamped receipt for Copia de sentencia with the cédula de ciudadanía until Ministry of Justice and Law marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Antecedentes judiciales",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Antecedentes judiciales",
+              "body": "Ministry of Justice and Law is a desk in Abelardo de la Espriella's cabinet, inaugurated on 7 August 2026. Ana María Vesga holds health and social protection. Viviane Morales holds national education. The cédula is the number on the file. Petro's equality ministry is not in this cabinet. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the cédula de ciudadanía to the form",
+              "body": "The name and number on the cédula de ciudadanía must match the Antecedentes judiciales form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Antecedentes judiciales receipt before you leave Bogotá. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-national-defense",
+      "name": "Ministry of National Defense",
+      "description": "Ministry of National Defense is a desk in Abelardo de la Espriella's cabinet, inaugurated on 7 August 2026. Ana María Vesga holds health and social protection. Viviane Morales holds national education. The cédula is the number on the file. Petro's equality ministry is not in this cabinet.",
+      "icon": "Shield",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Libreta militar",
+          "description": "Libreta militar is filed with Ministry of National Defense. Ministry of National Defense is a desk in Abelardo de la Espriella's cabinet, inaugurated on 7 August 2026. Ana María Vesga holds health and social protection. Viviane Morales holds national education. The cédula is the number on the file. Petro's equality ministry is not in this cabinet."
+        },
+        {
+          "name": "Habilitación de defensa",
+          "description": "Habilitación de defensa is filed with Ministry of National Defense. Ministry of National Defense is a desk in Abelardo de la Espriella's cabinet, inaugurated on 7 August 2026. Ana María Vesga holds health and social protection. Viviane Morales holds national education. The cédula is the number on the file. Petro's equality ministry is not in this cabinet."
+        },
+        {
+          "name": "Certificado de servicio",
+          "description": "Certificado de servicio is filed with Ministry of National Defense. Ministry of National Defense is a desk in Abelardo de la Espriella's cabinet, inaugurated on 7 August 2026. Ana María Vesga holds health and social protection. Viviane Morales holds national education. The cédula is the number on the file. Petro's equality ministry is not in this cabinet."
+        }
+      ],
+      "commonIssues": [
+        "The cédula de ciudadanía spelling does not match the Libreta militar file, so Ministry of National Defense sends the applicant back.",
+        "Habilitación de defensa slots in Bogotá fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Certificado de servicio was issued without the stamp Ministry of National Defense requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original cédula de ciudadanía. Ministry of National Defense will not open a Libreta militar file from a phone photo alone.",
+        "Keep the stamped receipt for Habilitación de defensa with the cédula de ciudadanía until Ministry of National Defense marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Libreta militar",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Libreta militar",
+              "body": "Ministry of National Defense is a desk in Abelardo de la Espriella's cabinet, inaugurated on 7 August 2026. Ana María Vesga holds health and social protection. Viviane Morales holds national education. The cédula is the number on the file. Petro's equality ministry is not in this cabinet. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the cédula de ciudadanía to the form",
+              "body": "The name and number on the cédula de ciudadanía must match the Libreta militar form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Libreta militar receipt before you leave Bogotá. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-agriculture-and-rural-development",
+      "name": "Ministry of Agriculture and Rural Development",
+      "description": "Ministry of Agriculture and Rural Development is a desk in Abelardo de la Espriella's cabinet, inaugurated on 7 August 2026. Ana María Vesga holds health and social protection. Viviane Morales holds national education. The cédula is the number on the file. Petro's equality ministry is not in this cabinet.",
+      "icon": "Wheat",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Registro de productor",
+          "description": "Registro de productor is filed with Ministry of Agriculture and Rural Development. Ministry of Agriculture and Rural Development is a desk in Abelardo de la Espriella's cabinet, inaugurated on 7 August 2026. Ana María Vesga holds health and social protection. Viviane Morales holds national education. The cédula is the number on the file. Petro's equality ministry is not in this cabinet."
+        },
+        {
+          "name": "Crédito agropecuario",
+          "description": "Crédito agropecuario is filed with Ministry of Agriculture and Rural Development. Ministry of Agriculture and Rural Development is a desk in Abelardo de la Espriella's cabinet, inaugurated on 7 August 2026. Ana María Vesga holds health and social protection. Viviane Morales holds national education. The cédula is the number on the file. Petro's equality ministry is not in this cabinet."
+        },
+        {
+          "name": "Certificado del ICA",
+          "description": "Certificado del ICA is filed with Ministry of Agriculture and Rural Development. Ministry of Agriculture and Rural Development is a desk in Abelardo de la Espriella's cabinet, inaugurated on 7 August 2026. Ana María Vesga holds health and social protection. Viviane Morales holds national education. The cédula is the number on the file. Petro's equality ministry is not in this cabinet."
+        }
+      ],
+      "commonIssues": [
+        "The cédula de ciudadanía spelling does not match the Registro de productor file, so Ministry of Agriculture and Rural Development sends the applicant back.",
+        "Crédito agropecuario slots in Bogotá fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Certificado del ICA was issued without the stamp Ministry of Agriculture and Rural Development requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original cédula de ciudadanía. Ministry of Agriculture and Rural Development will not open a Registro de productor file from a phone photo alone.",
+        "Keep the stamped receipt for Crédito agropecuario with the cédula de ciudadanía until Ministry of Agriculture and Rural Development marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Registro de productor",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Registro de productor",
+              "body": "Ministry of Agriculture and Rural Development is a desk in Abelardo de la Espriella's cabinet, inaugurated on 7 August 2026. Ana María Vesga holds health and social protection. Viviane Morales holds national education. The cédula is the number on the file. Petro's equality ministry is not in this cabinet. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the cédula de ciudadanía to the form",
+              "body": "The name and number on the cédula de ciudadanía must match the Registro de productor form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Registro de productor receipt before you leave Bogotá. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-labour",
+      "name": "Ministry of Labour",
+      "description": "Ministry of Labour is a desk in Abelardo de la Espriella's cabinet, inaugurated on 7 August 2026. Ana María Vesga holds health and social protection. Viviane Morales holds national education. The cédula is the number on the file. Petro's equality ministry is not in this cabinet.",
+      "icon": "Users",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Afiliación a Colpensiones pointer",
+          "description": "Afiliación a Colpensiones pointer is filed with Ministry of Labour. Ministry of Labour is a desk in Abelardo de la Espriella's cabinet, inaugurated on 7 August 2026. Ana María Vesga holds health and social protection. Viviane Morales holds national education. The cédula is the number on the file. Petro's equality ministry is not in this cabinet."
+        },
+        {
+          "name": "Queja laboral",
+          "description": "Queja laboral is filed with Ministry of Labour. Ministry of Labour is a desk in Abelardo de la Espriella's cabinet, inaugurated on 7 August 2026. Ana María Vesga holds health and social protection. Viviane Morales holds national education. The cédula is the number on the file. Petro's equality ministry is not in this cabinet."
+        },
+        {
+          "name": "Subsidio de desempleo",
+          "description": "Subsidio de desempleo is filed with Ministry of Labour. Ministry of Labour is a desk in Abelardo de la Espriella's cabinet, inaugurated on 7 August 2026. Ana María Vesga holds health and social protection. Viviane Morales holds national education. The cédula is the number on the file. Petro's equality ministry is not in this cabinet."
+        }
+      ],
+      "commonIssues": [
+        "The cédula de ciudadanía spelling does not match the Afiliación a Colpensiones pointer file, so Ministry of Labour sends the applicant back.",
+        "Queja laboral slots in Bogotá fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Subsidio de desempleo was issued without the stamp Ministry of Labour requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original cédula de ciudadanía. Ministry of Labour will not open a Afiliación a Colpensiones pointer file from a phone photo alone.",
+        "Keep the stamped receipt for Queja laboral with the cédula de ciudadanía until Ministry of Labour marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Afiliación a Colpensiones pointer",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Afiliación a Colpensiones pointer",
+              "body": "Ministry of Labour is a desk in Abelardo de la Espriella's cabinet, inaugurated on 7 August 2026. Ana María Vesga holds health and social protection. Viviane Morales holds national education. The cédula is the number on the file. Petro's equality ministry is not in this cabinet. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the cédula de ciudadanía to the form",
+              "body": "The name and number on the cédula de ciudadanía must match the Afiliación a Colpensiones pointer form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Afiliación a Colpensiones pointer receipt before you leave Bogotá. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-mines-and-energy",
+      "name": "Ministry of Mines and Energy",
+      "description": "Ministry of Mines and Energy is a desk in Abelardo de la Espriella's cabinet, inaugurated on 7 August 2026. Ana María Vesga holds health and social protection. Viviane Morales holds national education. The cédula is the number on the file. Petro's equality ministry is not in this cabinet.",
+      "icon": "Zap",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Cuenta de energía",
+          "description": "Cuenta de energía is filed with Ministry of Mines and Energy. Ministry of Mines and Energy is a desk in Abelardo de la Espriella's cabinet, inaugurated on 7 August 2026. Ana María Vesga holds health and social protection. Viviane Morales holds national education. The cédula is the number on the file. Petro's equality ministry is not in this cabinet."
+        },
+        {
+          "name": "Título minero",
+          "description": "Título minero is filed with Ministry of Mines and Energy. Ministry of Mines and Energy is a desk in Abelardo de la Espriella's cabinet, inaugurated on 7 August 2026. Ana María Vesga holds health and social protection. Viviane Morales holds national education. The cédula is the number on the file. Petro's equality ministry is not in this cabinet."
+        },
+        {
+          "name": "Subsidio de gas",
+          "description": "Subsidio de gas is filed with Ministry of Mines and Energy. Ministry of Mines and Energy is a desk in Abelardo de la Espriella's cabinet, inaugurated on 7 August 2026. Ana María Vesga holds health and social protection. Viviane Morales holds national education. The cédula is the number on the file. Petro's equality ministry is not in this cabinet."
+        }
+      ],
+      "commonIssues": [
+        "The cédula de ciudadanía spelling does not match the Cuenta de energía file, so Ministry of Mines and Energy sends the applicant back.",
+        "Título minero slots in Bogotá fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Subsidio de gas was issued without the stamp Ministry of Mines and Energy requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original cédula de ciudadanía. Ministry of Mines and Energy will not open a Cuenta de energía file from a phone photo alone.",
+        "Keep the stamped receipt for Título minero with the cédula de ciudadanía until Ministry of Mines and Energy marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Cuenta de energía",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Cuenta de energía",
+              "body": "Ministry of Mines and Energy is a desk in Abelardo de la Espriella's cabinet, inaugurated on 7 August 2026. Ana María Vesga holds health and social protection. Viviane Morales holds national education. The cédula is the number on the file. Petro's equality ministry is not in this cabinet. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the cédula de ciudadanía to the form",
+              "body": "The name and number on the cédula de ciudadanía must match the Cuenta de energía form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Cuenta de energía receipt before you leave Bogotá. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-commerce-industry-and-tourism",
+      "name": "Ministry of Commerce, Industry and Tourism",
+      "description": "Ministry of Commerce, Industry and Tourism is a desk in Abelardo de la Espriella's cabinet, inaugurated on 7 August 2026. Ana María Vesga holds health and social protection. Viviane Morales holds national education. The cédula is the number on the file. Petro's equality ministry is not in this cabinet.",
+      "icon": "Briefcase",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Registro mercantil",
+          "description": "Registro mercantil is filed with Ministry of Commerce, Industry and Tourism. Ministry of Commerce, Industry and Tourism is a desk in Abelardo de la Espriella's cabinet, inaugurated on 7 August 2026. Ana María Vesga holds health and social protection. Viviane Morales holds national education. The cédula is the number on the file. Petro's equality ministry is not in this cabinet."
+        },
+        {
+          "name": "Registro Nacional de Turismo",
+          "description": "Registro Nacional de Turismo is filed with Ministry of Commerce, Industry and Tourism. Ministry of Commerce, Industry and Tourism is a desk in Abelardo de la Espriella's cabinet, inaugurated on 7 August 2026. Ana María Vesga holds health and social protection. Viviane Morales holds national education. The cédula is the number on the file. Petro's equality ministry is not in this cabinet."
+        },
+        {
+          "name": "Licencia de industria",
+          "description": "Licencia de industria is filed with Ministry of Commerce, Industry and Tourism. Ministry of Commerce, Industry and Tourism is a desk in Abelardo de la Espriella's cabinet, inaugurated on 7 August 2026. Ana María Vesga holds health and social protection. Viviane Morales holds national education. The cédula is the number on the file. Petro's equality ministry is not in this cabinet."
+        }
+      ],
+      "commonIssues": [
+        "The cédula de ciudadanía spelling does not match the Registro mercantil file, so Ministry of Commerce, Industry and Tourism sends the applicant back.",
+        "Registro Nacional de Turismo slots in Bogotá fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Licencia de industria was issued without the stamp Ministry of Commerce, Industry and Tourism requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original cédula de ciudadanía. Ministry of Commerce, Industry and Tourism will not open a Registro mercantil file from a phone photo alone.",
+        "Keep the stamped receipt for Registro Nacional de Turismo with the cédula de ciudadanía until Ministry of Commerce, Industry and Tourism marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Registro mercantil",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Registro mercantil",
+              "body": "Ministry of Commerce, Industry and Tourism is a desk in Abelardo de la Espriella's cabinet, inaugurated on 7 August 2026. Ana María Vesga holds health and social protection. Viviane Morales holds national education. The cédula is the number on the file. Petro's equality ministry is not in this cabinet. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the cédula de ciudadanía to the form",
+              "body": "The name and number on the cédula de ciudadanía must match the Registro mercantil form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Registro mercantil receipt before you leave Bogotá. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-environment-and-sustainable-development",
+      "name": "Ministry of Environment and Sustainable Development",
+      "description": "Ministry of Environment and Sustainable Development is a desk in Abelardo de la Espriella's cabinet, inaugurated on 7 August 2026. Ana María Vesga holds health and social protection. Viviane Morales holds national education. The cédula is the number on the file. Petro's equality ministry is not in this cabinet.",
+      "icon": "Trees",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Licencia ambiental",
+          "description": "Licencia ambiental is filed with Ministry of Environment and Sustainable Development. Ministry of Environment and Sustainable Development is a desk in Abelardo de la Espriella's cabinet, inaugurated on 7 August 2026. Ana María Vesga holds health and social protection. Viviane Morales holds national education. The cédula is the number on the file. Petro's equality ministry is not in this cabinet."
+        },
+        {
+          "name": "Denuncia de deforestación",
+          "description": "Denuncia de deforestación is filed with Ministry of Environment and Sustainable Development. Ministry of Environment and Sustainable Development is a desk in Abelardo de la Espriella's cabinet, inaugurated on 7 August 2026. Ana María Vesga holds health and social protection. Viviane Morales holds national education. The cédula is the number on the file. Petro's equality ministry is not in this cabinet."
+        },
+        {
+          "name": "Permiso de vertimiento",
+          "description": "Permiso de vertimiento is filed with Ministry of Environment and Sustainable Development. Ministry of Environment and Sustainable Development is a desk in Abelardo de la Espriella's cabinet, inaugurated on 7 August 2026. Ana María Vesga holds health and social protection. Viviane Morales holds national education. The cédula is the number on the file. Petro's equality ministry is not in this cabinet."
+        }
+      ],
+      "commonIssues": [
+        "The cédula de ciudadanía spelling does not match the Licencia ambiental file, so Ministry of Environment and Sustainable Development sends the applicant back.",
+        "Denuncia de deforestación slots in Bogotá fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Permiso de vertimiento was issued without the stamp Ministry of Environment and Sustainable Development requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original cédula de ciudadanía. Ministry of Environment and Sustainable Development will not open a Licencia ambiental file from a phone photo alone.",
+        "Keep the stamped receipt for Denuncia de deforestación with the cédula de ciudadanía until Ministry of Environment and Sustainable Development marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Licencia ambiental",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Licencia ambiental",
+              "body": "Ministry of Environment and Sustainable Development is a desk in Abelardo de la Espriella's cabinet, inaugurated on 7 August 2026. Ana María Vesga holds health and social protection. Viviane Morales holds national education. The cédula is the number on the file. Petro's equality ministry is not in this cabinet. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the cédula de ciudadanía to the form",
+              "body": "The name and number on the cédula de ciudadanía must match the Licencia ambiental form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Licencia ambiental receipt before you leave Bogotá. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-housing-city-and-territory",
+      "name": "Ministry of Housing, City and Territory",
+      "description": "Ministry of Housing, City and Territory is a desk in Abelardo de la Espriella's cabinet, inaugurated on 7 August 2026. Ana María Vesga holds health and social protection. Viviane Morales holds national education. The cédula is the number on the file. Petro's equality ministry is not in this cabinet.",
+      "icon": "Home",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Postulación de vivienda",
+          "description": "Postulación de vivienda is filed with Ministry of Housing, City and Territory. Ministry of Housing, City and Territory is a desk in Abelardo de la Espriella's cabinet, inaugurated on 7 August 2026. Ana María Vesga holds health and social protection. Viviane Morales holds national education. The cédula is the number on the file. Petro's equality ministry is not in this cabinet."
+        },
+        {
+          "name": "Subsidio de arriendo",
+          "description": "Subsidio de arriendo is filed with Ministry of Housing, City and Territory. Ministry of Housing, City and Territory is a desk in Abelardo de la Espriella's cabinet, inaugurated on 7 August 2026. Ana María Vesga holds health and social protection. Viviane Morales holds national education. The cédula is the number on the file. Petro's equality ministry is not in this cabinet."
+        },
+        {
+          "name": "Licencia de construcción",
+          "description": "Licencia de construcción is filed with Ministry of Housing, City and Territory. Ministry of Housing, City and Territory is a desk in Abelardo de la Espriella's cabinet, inaugurated on 7 August 2026. Ana María Vesga holds health and social protection. Viviane Morales holds national education. The cédula is the number on the file. Petro's equality ministry is not in this cabinet."
+        }
+      ],
+      "commonIssues": [
+        "The cédula de ciudadanía spelling does not match the Postulación de vivienda file, so Ministry of Housing, City and Territory sends the applicant back.",
+        "Subsidio de arriendo slots in Bogotá fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Licencia de construcción was issued without the stamp Ministry of Housing, City and Territory requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original cédula de ciudadanía. Ministry of Housing, City and Territory will not open a Postulación de vivienda file from a phone photo alone.",
+        "Keep the stamped receipt for Subsidio de arriendo with the cédula de ciudadanía until Ministry of Housing, City and Territory marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Postulación de vivienda",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Postulación de vivienda",
+              "body": "Ministry of Housing, City and Territory is a desk in Abelardo de la Espriella's cabinet, inaugurated on 7 August 2026. Ana María Vesga holds health and social protection. Viviane Morales holds national education. The cédula is the number on the file. Petro's equality ministry is not in this cabinet. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the cédula de ciudadanía to the form",
+              "body": "The name and number on the cédula de ciudadanía must match the Postulación de vivienda form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Postulación de vivienda receipt before you leave Bogotá. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-information-and-communications-technologies",
+      "name": "Ministry of Information and Communications Technologies",
+      "description": "Ministry of Information and Communications Technologies is a desk in Abelardo de la Espriella's cabinet, inaugurated on 7 August 2026. Ana María Vesga holds health and social protection. Viviane Morales holds national education. The cédula is the number on the file. Petro's equality ministry is not in this cabinet.",
+      "icon": "Radio",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Queja ante el MinTIC",
+          "description": "Queja ante el MinTIC is filed with Ministry of Information and Communications Technologies. Ministry of Information and Communications Technologies is a desk in Abelardo de la Espriella's cabinet, inaugurated on 7 August 2026. Ana María Vesga holds health and social protection. Viviane Morales holds national education. The cédula is the number on the file. Petro's equality ministry is not in this cabinet."
+        },
+        {
+          "name": "Registro de operador",
+          "description": "Registro de operador is filed with Ministry of Information and Communications Technologies. Ministry of Information and Communications Technologies is a desk in Abelardo de la Espriella's cabinet, inaugurated on 7 August 2026. Ana María Vesga holds health and social protection. Viviane Morales holds national education. The cédula is the number on the file. Petro's equality ministry is not in this cabinet."
+        },
+        {
+          "name": "Trámite digital",
+          "description": "Trámite digital is filed with Ministry of Information and Communications Technologies. Ministry of Information and Communications Technologies is a desk in Abelardo de la Espriella's cabinet, inaugurated on 7 August 2026. Ana María Vesga holds health and social protection. Viviane Morales holds national education. The cédula is the number on the file. Petro's equality ministry is not in this cabinet."
+        }
+      ],
+      "commonIssues": [
+        "The cédula de ciudadanía spelling does not match the Queja ante el MinTIC file, so Ministry of Information and Communications Technologies sends the applicant back.",
+        "Registro de operador slots in Bogotá fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Trámite digital was issued without the stamp Ministry of Information and Communications Technologies requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original cédula de ciudadanía. Ministry of Information and Communications Technologies will not open a Queja ante el MinTIC file from a phone photo alone.",
+        "Keep the stamped receipt for Registro de operador with the cédula de ciudadanía until Ministry of Information and Communications Technologies marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Queja ante el MinTIC",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Queja ante el MinTIC",
+              "body": "Ministry of Information and Communications Technologies is a desk in Abelardo de la Espriella's cabinet, inaugurated on 7 August 2026. Ana María Vesga holds health and social protection. Viviane Morales holds national education. The cédula is the number on the file. Petro's equality ministry is not in this cabinet. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the cédula de ciudadanía to the form",
+              "body": "The name and number on the cédula de ciudadanía must match the Queja ante el MinTIC form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Queja ante el MinTIC receipt before you leave Bogotá. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-transport",
+      "name": "Ministry of Transport",
+      "description": "Ministry of Transport is a desk in Abelardo de la Espriella's cabinet, inaugurated on 7 August 2026. Ana María Vesga holds health and social protection. Viviane Morales holds national education. The cédula is the number on the file. Petro's equality ministry is not in this cabinet.",
+      "icon": "Bus",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Licencia de conducción",
+          "description": "Licencia de conducción is filed with Ministry of Transport. Ministry of Transport is a desk in Abelardo de la Espriella's cabinet, inaugurated on 7 August 2026. Ana María Vesga holds health and social protection. Viviane Morales holds national education. The cédula is the number on the file. Petro's equality ministry is not in this cabinet."
+        },
+        {
+          "name": "Tarjeta de operación",
+          "description": "Tarjeta de operación is filed with Ministry of Transport. Ministry of Transport is a desk in Abelardo de la Espriella's cabinet, inaugurated on 7 August 2026. Ana María Vesga holds health and social protection. Viviane Morales holds national education. The cédula is the number on the file. Petro's equality ministry is not in this cabinet."
+        },
+        {
+          "name": "Queja de peaje",
+          "description": "Queja de peaje is filed with Ministry of Transport. Ministry of Transport is a desk in Abelardo de la Espriella's cabinet, inaugurated on 7 August 2026. Ana María Vesga holds health and social protection. Viviane Morales holds national education. The cédula is the number on the file. Petro's equality ministry is not in this cabinet."
+        }
+      ],
+      "commonIssues": [
+        "The cédula de ciudadanía spelling does not match the Licencia de conducción file, so Ministry of Transport sends the applicant back.",
+        "Tarjeta de operación slots in Bogotá fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Queja de peaje was issued without the stamp Ministry of Transport requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original cédula de ciudadanía. Ministry of Transport will not open a Licencia de conducción file from a phone photo alone.",
+        "Keep the stamped receipt for Tarjeta de operación with the cédula de ciudadanía until Ministry of Transport marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Licencia de conducción",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Licencia de conducción",
+              "body": "Ministry of Transport is a desk in Abelardo de la Espriella's cabinet, inaugurated on 7 August 2026. Ana María Vesga holds health and social protection. Viviane Morales holds national education. The cédula is the number on the file. Petro's equality ministry is not in this cabinet. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the cédula de ciudadanía to the form",
+              "body": "The name and number on the cédula de ciudadanía must match the Licencia de conducción form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Licencia de conducción receipt before you leave Bogotá. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-culture",
+      "name": "Ministry of Culture",
+      "description": "Ministry of Culture is a desk in Abelardo de la Espriella's cabinet, inaugurated on 7 August 2026. Ana María Vesga holds health and social protection. Viviane Morales holds national education. The cédula is the number on the file. Petro's equality ministry is not in this cabinet.",
+      "icon": "Landmark",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Estímulo cultural",
+          "description": "Estímulo cultural is filed with Ministry of Culture. Ministry of Culture is a desk in Abelardo de la Espriella's cabinet, inaugurated on 7 August 2026. Ana María Vesga holds health and social protection. Viviane Morales holds national education. The cédula is the number on the file. Petro's equality ministry is not in this cabinet."
+        },
+        {
+          "name": "Permiso patrimonial",
+          "description": "Permiso patrimonial is filed with Ministry of Culture. Ministry of Culture is a desk in Abelardo de la Espriella's cabinet, inaugurated on 7 August 2026. Ana María Vesga holds health and social protection. Viviane Morales holds national education. The cédula is the number on the file. Petro's equality ministry is not in this cabinet."
+        },
+        {
+          "name": "Registro de museo",
+          "description": "Registro de museo is filed with Ministry of Culture. Ministry of Culture is a desk in Abelardo de la Espriella's cabinet, inaugurated on 7 August 2026. Ana María Vesga holds health and social protection. Viviane Morales holds national education. The cédula is the number on the file. Petro's equality ministry is not in this cabinet."
+        }
+      ],
+      "commonIssues": [
+        "The cédula de ciudadanía spelling does not match the Estímulo cultural file, so Ministry of Culture sends the applicant back.",
+        "Permiso patrimonial slots in Bogotá fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Registro de museo was issued without the stamp Ministry of Culture requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original cédula de ciudadanía. Ministry of Culture will not open a Estímulo cultural file from a phone photo alone.",
+        "Keep the stamped receipt for Permiso patrimonial with the cédula de ciudadanía until Ministry of Culture marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Estímulo cultural",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Estímulo cultural",
+              "body": "Ministry of Culture is a desk in Abelardo de la Espriella's cabinet, inaugurated on 7 August 2026. Ana María Vesga holds health and social protection. Viviane Morales holds national education. The cédula is the number on the file. Petro's equality ministry is not in this cabinet. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the cédula de ciudadanía to the form",
+              "body": "The name and number on the cédula de ciudadanía must match the Estímulo cultural form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Estímulo cultural receipt before you leave Bogotá. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-science-technology-and-innovation",
+      "name": "Ministry of Science, Technology and Innovation",
+      "description": "Ministry of Science, Technology and Innovation is a desk in Abelardo de la Espriella's cabinet, inaugurated on 7 August 2026. Ana María Vesga holds health and social protection. Viviane Morales holds national education. The cédula is the number on the file. Petro's equality ministry is not in this cabinet.",
+      "icon": "Radio",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Convocatoria de Minciencias",
+          "description": "Convocatoria de Minciencias is filed with Ministry of Science, Technology and Innovation. Ministry of Science, Technology and Innovation is a desk in Abelardo de la Espriella's cabinet, inaugurated on 7 August 2026. Ana María Vesga holds health and social protection. Viviane Morales holds national education. The cédula is the number on the file. Petro's equality ministry is not in this cabinet."
+        },
+        {
+          "name": "Dossier de investigación",
+          "description": "Dossier de investigación is filed with Ministry of Science, Technology and Innovation. Ministry of Science, Technology and Innovation is a desk in Abelardo de la Espriella's cabinet, inaugurated on 7 August 2026. Ana María Vesga holds health and social protection. Viviane Morales holds national education. The cédula is the number on the file. Petro's equality ministry is not in this cabinet."
+        },
+        {
+          "name": "Consulta de beca",
+          "description": "Consulta de beca is filed with Ministry of Science, Technology and Innovation. Ministry of Science, Technology and Innovation is a desk in Abelardo de la Espriella's cabinet, inaugurated on 7 August 2026. Ana María Vesga holds health and social protection. Viviane Morales holds national education. The cédula is the number on the file. Petro's equality ministry is not in this cabinet."
+        }
+      ],
+      "commonIssues": [
+        "The cédula de ciudadanía spelling does not match the Convocatoria de Minciencias file, so Ministry of Science, Technology and Innovation sends the applicant back.",
+        "Dossier de investigación slots in Bogotá fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Consulta de beca was issued without the stamp Ministry of Science, Technology and Innovation requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original cédula de ciudadanía. Ministry of Science, Technology and Innovation will not open a Convocatoria de Minciencias file from a phone photo alone.",
+        "Keep the stamped receipt for Dossier de investigación with the cédula de ciudadanía until Ministry of Science, Technology and Innovation marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Convocatoria de Minciencias",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Convocatoria de Minciencias",
+              "body": "Ministry of Science, Technology and Innovation is a desk in Abelardo de la Espriella's cabinet, inaugurated on 7 August 2026. Ana María Vesga holds health and social protection. Viviane Morales holds national education. The cédula is the number on the file. Petro's equality ministry is not in this cabinet. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the cédula de ciudadanía to the form",
+              "body": "The name and number on the cédula de ciudadanía must match the Convocatoria de Minciencias form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Convocatoria de Minciencias receipt before you leave Bogotá. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-sports",
+      "name": "Ministry of Sports",
+      "description": "Ministry of Sports is a desk in Abelardo de la Espriella's cabinet, inaugurated on 7 August 2026. Ana María Vesga holds health and social protection. Viviane Morales holds national education. The cédula is the number on the file. Petro's equality ministry is not in this cabinet.",
+      "icon": "Users",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Reconocimiento de federación",
+          "description": "Reconocimiento de federación is filed with Ministry of Sports. Ministry of Sports is a desk in Abelardo de la Espriella's cabinet, inaugurated on 7 August 2026. Ana María Vesga holds health and social protection. Viviane Morales holds national education. The cédula is the number on the file. Petro's equality ministry is not in this cabinet."
+        },
+        {
+          "name": "Beca deportiva",
+          "description": "Beca deportiva is filed with Ministry of Sports. Ministry of Sports is a desk in Abelardo de la Espriella's cabinet, inaugurated on 7 August 2026. Ana María Vesga holds health and social protection. Viviane Morales holds national education. The cédula is the number on the file. Petro's equality ministry is not in this cabinet."
+        },
+        {
+          "name": "Permiso de evento",
+          "description": "Permiso de evento is filed with Ministry of Sports. Ministry of Sports is a desk in Abelardo de la Espriella's cabinet, inaugurated on 7 August 2026. Ana María Vesga holds health and social protection. Viviane Morales holds national education. The cédula is the number on the file. Petro's equality ministry is not in this cabinet."
+        }
+      ],
+      "commonIssues": [
+        "The cédula de ciudadanía spelling does not match the Reconocimiento de federación file, so Ministry of Sports sends the applicant back.",
+        "Beca deportiva slots in Bogotá fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Permiso de evento was issued without the stamp Ministry of Sports requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original cédula de ciudadanía. Ministry of Sports will not open a Reconocimiento de federación file from a phone photo alone.",
+        "Keep the stamped receipt for Beca deportiva with the cédula de ciudadanía until Ministry of Sports marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Reconocimiento de federación",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Reconocimiento de federación",
+              "body": "Ministry of Sports is a desk in Abelardo de la Espriella's cabinet, inaugurated on 7 August 2026. Ana María Vesga holds health and social protection. Viviane Morales holds national education. The cédula is the number on the file. Petro's equality ministry is not in this cabinet. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the cédula de ciudadanía to the form",
+              "body": "The name and number on the cédula de ciudadanía must match the Reconocimiento de federación form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Reconocimiento de federación receipt before you leave Bogotá. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
